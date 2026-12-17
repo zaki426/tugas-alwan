@@ -1,0 +1,32 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int pilihan, jumlah, total;
+    char lagi;
+
+    do {
+        cout << "=== MENU ===" << endl;
+        cout << "1. Soto  (15000)" << endl;
+        cout << "2. Rawon (20000)" << endl;
+        cout << "Pilih (1/2) : ";
+        cin >> pilihan;
+
+        cout << "Jumlah : ";
+        cin >> jumlah;
+
+        if (pilihan == 1) {
+            total = jumlah * 15000;
+        } else {
+            total = jumlah * 20000;
+        }
+
+        cout << "Total : Rp " << total << endl;
+
+        cout << "Lagi? (y/n) : ";
+        cin >> lagi;
+
+    } while (lagi == 'y');
+
+    return 0;
+}
