@@ -1,0 +1,28 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int nilai;
+    char lagi;
+
+    do {
+        cout << "Input Nilai : ";
+        cin >> nilai;
+
+        if (nilai > 90) {
+            cout << "Nilai : A" << endl;
+        } else if (nilai > 80) {
+            cout << "Nilai : B" << endl;
+        } else if (nilai > 70) {
+            cout << "Nilai : C" << endl;
+        } else {
+            cout << "Nilai : D" << endl;
+        }
+
+        cout << "Lagi? (y/n) : ";
+        cin >> lagi;
+
+    } while (lagi == 'y');
+
+    return 0;
+}
