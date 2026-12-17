@@ -1,0 +1,30 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string nama, sekolah;
+    char jawab;
+
+    do {
+        cout << "Masukkan Nama    : ";
+        cin >> nama;
+
+        cout << "Masukkan Sekolah : ";
+        cin >> sekolah;
+
+        cout << "\nData Siswa:" << endl;
+        cout << "Nama    : " << nama << endl;
+        cout << "Sekolah : " << sekolah << endl;
+
+        cout << "\nIngin input lagi? (y/n) : ";
+        cin >> jawab;
+
+        cout << endl;
+
+    } while (jawab == 'y' || jawab == 'Y');
+
+    cout << "Program selesai." << endl;
+
+    return 0;
+}
